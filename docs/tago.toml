@@ -1,0 +1,10 @@
+title       = "nationalize"
+baseURL     = "https://nationalize-cli.tamnd.com/"
+description = "A command line for nationalize."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/nationalize-cli"
